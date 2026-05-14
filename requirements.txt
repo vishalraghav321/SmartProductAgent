@@ -1,0 +1,4 @@
+requests
+crewai
+google-genai
+flask
